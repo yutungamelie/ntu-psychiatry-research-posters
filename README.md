@@ -8,7 +8,8 @@ Highlighted works include:
 - **Boba Buddy** – Data pipelines and product development for a bubble tea discovery app in Taiwan.  
 - **HongKongerX2** – Social media analytics and strategy for a cross-regional collective promoting Cantonese language and culture.  
 - **NTU Hospital Research Posters** – Statistical analyses and academic outputs from psychiatry and clinical studies.  
-- **Master’s Thesis (NTU, M.S. in Statistics)** – Multimodal data science modeling for predicting cognition scores in chronic disease patients.  
+- **Master’s Thesis (NTU, M.S. in Statistics)** – Multimodal data science modeling for predicting cognition scores in chronic disease patients.
+- **ChatBots & RAG Demos** – *NextSeq Counselor* (evidence-based RAG with permissioned retrieval) and *MovieBot* (end-to-end LINE/Django recommendation).
 
 This portfolio integrates my skills in **coding (Python/R), mathematical modeling, and data storytelling**, applied across industry, media, and academia.
 
@@ -44,4 +45,11 @@ Sleeping Pills for Hospitalized Mental Patients in National Taiwan Hospital](pos
   精神科住院病人「非常規安眠藥物使用之醫病共享決策」成效評估
 
 
+## ChatBots & RAG Demos
+- **NextSeq Counselor — Evidence-based RAG with Permissioned Retrieval**  
+  Safety-aware retrieval pipelines and access control for domain content; designed for trustworthy, auditable responses.  
+  **Slides:** [ChatBot.pdf](ChatBot.pdf)
+- **MovieBot — End-to-End LINE/Django Recommendation Demo**  
+  A lightweight recommender with messaging-app UX, showcasing data ingestion → ranking → feedback loop.  
+  **Slides:** [ChatBot.pdf](ChatBot.pdf)
 
