@@ -46,10 +46,10 @@ Sleeping Pills for Hospitalized Mental Patients in National Taiwan Hospital](pos
 
 
 ## ChatBots & RAG Demos
+ **Slides:** [ChatBot.pdf](ChatBot.pdf)
 - **NextSeq Counselor — Evidence-based RAG with Permissioned Retrieval**  
   Safety-aware retrieval pipelines and access control for domain content; designed for trustworthy, auditable responses.  
-  **Slides:** [ChatBot.pdf](ChatBot.pdf)
 - **MovieBot — End-to-End LINE/Django Recommendation Demo**  
   A lightweight recommender with messaging-app UX, showcasing data ingestion → ranking → feedback loop.  
-  **Slides:** [ChatBot.pdf](ChatBot.pdf)
+ 
 
