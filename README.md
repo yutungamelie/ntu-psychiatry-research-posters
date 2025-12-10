@@ -34,7 +34,7 @@ A multimodal data science modeling project for predicting cognition scores.   <b
 Team project for the Machine Learning course, focused on predicting game outcomes on the “Hyper Thrill Machine Learning Baseball (HTMLB)” platform. 
 We systematically compared LIBSVM, LSTM, Random Forest, Logistic Regression, and a non-ML linear baseline on an irregular, partially missing time-series dataset.
 We carefully cleaned multi-season game data, engineered summary statistics, and compared LIBSVM, LSTM, Random Forest, Logistic Regression, and a statistical baseline under a consistent evaluation pipeline. The report emphasizes clear reasoning, full configuration details, and the key finding that a well-engineered logistic regression can outperform more complex models on noisy sports data.
- - **Report:** [HTML_Final.pdf](HTML_Final.pdf)
+ - **Report:** [HTML_Final.pdf](HTML_final.pdf)
 
  
 ## ChatBots & RAG Demos
