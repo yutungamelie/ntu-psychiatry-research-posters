@@ -11,7 +11,6 @@ Highlighted works include:
 - **HongKongerX2** – Social media analytics and strategy for a cross-regional collective promoting Cantonese language and culture.
 - **NTU Hospital Research Posters** – Statistical analyses and academic outputs from psychiatry and clinical studies. 
 
-- 
 This portfolio integrates my skills in **coding (Python/R), mathematical modeling, and data storytelling**, applied across industry, media, and academia.
 
 
